@@ -1,66 +1,25 @@
-# Autosave files
-*.asv
-*.m~
-*.autosave
-*.slx.r*
-*.mdl.r*
+# 1) 所有实验工程中的结果目录（acquisition / tracking / pseudorange 通吃）
+**/Results_Data/
+**/Results_Images/
 
-# Derived content-obscured files
-*.p
-
-# Compiled MEX files
-*.mex*
-
-# Packaged app and toolbox files
-*.mlappinstall
-*.mltbx
-
-# Deployable archives
-*.ctf
-
-# Generated helpsearch folders
-helpsearch*/
-
-# Code generation folders
-slprj/
-sccprj/
-codegen/
-
-# Cache files
-*.slxc
-
-# Cloud based storage dotfile
-.MATLABDriveTag
-
-# buildtool cache folder
-.buildtool/
-
-# SimBiology backup files
-*.sbproj.backup
-*.sbproj.bak
-data\*.bin
-*.bin
-
-
-# ========= 2. 忽略所有结果数据 =========
-# 每个 acquisition 子项目里的结果文件夹
-acquisition/**/Results_Data/
-acquisition/**/Results_Images/
-
-# 如果你懒得区分，直接忽略所有 .mat 结果：
+# 2) 所有 .mat 结果文件（万一你忘记放 Results_Data 也不会被加进仓库）
 *.mat
 
-# ========= 3. 忽略大文档（书本 PDF / docx） =========
+# 3) 书本原始源码
+SourceCode/
+
+# 4) 文档 & 压缩包（书、论文、光盘资料等）
 *.pdf
 *.doc
 *.docx
+*.zip
 
-# ========= 4. MATLAB 自动保存 / 临时文件 =========
+# 5) MATLAB 临时文件
 *.asv
 *.m~
 *.bak
 
-# ========= 5. IDE/系统垃圾文件 =========
+# 6) IDE / 系统垃圾
 .vscode/
 *.code-workspace
 .DS_Store
