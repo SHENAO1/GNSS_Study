@@ -1,0 +1,80 @@
+###############################################################################
+# MATLAB & Simulink Recommended Git Attributes
+# 避免 Git 将二进制文件错误地按文本合并，确保工程安全。
+###############################################################################
+
+# ========== MATLAB / SIMULINK 二进制文件（必须标记） ==========
+*.mat     binary
+*.slx     binary
+*.mdl     binary
+*.mlapp   binary
+*.mlx     binary
+*.p       binary
+*.sldd    binary
+*.slxp    binary
+*.mexa64  binary
+*.mexw64  binary
+*.mexmaci64 binary
+
+# MATLAB 工程文件（project files）
+*.prj     binary
+*.mlproj  binary
+
+# ========== 图像 / 论文 / 文档类（全部作为二进制） ==========
+*.eps     binary
+*.pdf     binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.tif     binary
+*.bmp     binary
+
+*.docx    binary
+*.doc     binary
+*.pptx    binary
+*.ppt     binary
+*.xlsx    binary
+*.xls     binary
+
+# ========== 数据文件（一般不可 diff） ==========
+*.bin     binary
+*.dat     binary
+*.hdf     binary
+*.h5      binary
+
+# ========== 常见科学绘图、仿真、信号处理文件 ==========
+*.fig     binary
+*.stl     binary
+*.pcap    binary
+*.pcapng  binary
+
+# ========== 压缩包 ==========
+*.zip     binary
+*.rar     binary
+*.7z      binary
+*.tar     binary
+*.gz      binary
+
+###############################################################################
+# 文本文件 —— Git 将其视为文本，正常 diff（MATLAB 代码等）
+###############################################################################
+
+# MATLAB / C / Python / 文本
+*.m       text
+*.c       text
+*.cpp     text
+*.h       text
+*.py      text
+*.txt     text
+*.md      text
+*.json    text
+*.yml     text
+*.yaml    text
+*.xml     text
+
+# 强制统一换行符（可选）
+# * text=auto
+
+###############################################################################
+# END OF FILE
+###############################################################################
